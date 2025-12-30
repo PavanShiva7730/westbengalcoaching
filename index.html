@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Online Classes Widget</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #ffffff;
+  color: #111827;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.classes-heading {
+  font-size: 20px;
+  font-weight: 600;
+  border-left: 3px solid #2d6bfa;
+  padding-left: 8px;
+  margin-bottom: 10px;
+}
+
+/* FEATURES */
+.features-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #065f46;
+  background: #ecfdf5;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.feature-tick {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #22c55e;
+  color: #ffffff;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* CARDS */
+.carousel-viewport {
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 16px;
+}
+
+.course-card {
+  flex: 0 0 100%;
+  max-width: 260px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(15,23,42,0.06);
+}
+
+.course-image-wrapper {
+  padding-top: 60%;
+  position: relative;
+}
+
+.course-image-wrapper img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.course-content {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.course-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* ENROLL BUTTON */
+.enroll-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 8px 0;
+  border-radius: 8px;
+  border: none;
+  background: #00b3d6;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.enroll-btn:hover {
+  background: #009bb8;
+}
+
+.course-provider {
+  font-size: 12px;
+  color: #868b96;
+  margin-top: 6px;
+}
+
+.course-meta {
+  font-size: 12px;
+  color: #5b5f69;
+  margin-top: 6px;
+}
+
+/* RESPONSIVE */
+@media (min-width: 480px) {
+  .course-card { flex: 0 0 calc(50% - 8px); }
+}
+@media (min-width: 768px) {
+  .course-card { flex: 0 0 calc(33.333% - 10px); }
+}
+@media (min-width: 1024px) {
+  .course-card { flex: 0 0 calc(25% - 12px); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h3 class="classes-heading">
+    Online classes of WB Police Constable and WBSSC Exams @₹1
+  </h3>
+
+  <div class="features-row">
+    <div class="feature-item">
+      <span class="feature-tick">✓</span> Mock Tests
+    </div>
+    <div class="feature-item">
+      <span class="feature-tick">✓</span> PYP
+    </div>
+    <div class="feature-item">
+      <span class="feature-tick">✓</span> Study Notes
+    </div>
+  </div>
+
+  <div class="carousel-viewport">
+    <div class="carousel-track">
+
+      <!-- CARD 1 -->
+      <article class="course-card">
+        <div class="course-image-wrapper">
+          <img src="https://cdn.testbook.com/images/production/WB%20Police%20Constable%20BIJETA%20Live%20Batch%28Practice%29_product_facultiesImage_all_1760451172.png">
+        </div>
+        <div class="course-content">
+          <h4 class="course-title">WB Police Constable বিজেতা Live Batch</h4>
+          <button class="enroll-btn" onclick="window.open('https://testbk.co/1nf48','_blank')">
+            Enroll Now
+          </button>
+          <div class="course-provider">Testbook & Team</div>
+          <div class="course-meta">Course Language: Bengali</div>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="course-card">
+        <div class="course-image-wrapper">
+          <img src="https://cdn.testbook.com/images/production/WBSSC%20Group%20C%202025%20-%20%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%AC%20RELOADED_product_facultiesImage_all_1763560366.png">
+        </div>
+        <div class="course-content">
+          <h4 class="course-title">WBSSC Group C 2025 বিপ্লব (Reloaded) Live Batch</h4>
+          <button class="enroll-btn" onclick="window.open('https://testbk.co/1nf41','_blank')">
+            Enroll Now
+          </button>
+          <div class="course-provider">Testbook & Team</div>
+          <div class="course-meta">Course Language: Bengali</div>
+        </div>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="course-card">
+        <div class="course-image-wrapper">
+          <img src="https://cdn.testbook.com/images/production/WBSSC%20Group%20D%202025%20-%20%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%AE%E0%A7%87%E0%A6%B7%20Reloaded_product_facultiesImage_all_1763560440.png" loading="lazy">
+        </div>
+        <div class="course-content">
+          <h4 class="course-title">WBSSC Group D 2025 উন্মেষ (Reloaded) Live Batch</h4>
+          <button class="enroll-btn" onclick="window.open('https://testbk.co/1nf46','_blank')">
+            Enroll Now
+          </button>
+          <div class="course-provider">Testbook & Team</div>
+          <div class="course-meta">Course Language: Bengali</div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
